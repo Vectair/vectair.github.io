@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.vectair.twa",
+        "sha256_cert_fingerprints": ["8C:31:36:4E:2C:75:C7:D1:9D:08:55:86:F0:D9:2D:36:6A:56:DE:4C:C4:65:EB:16:35:52:EE:4D:47:C7:99:D8"]
+      }
+    }]
